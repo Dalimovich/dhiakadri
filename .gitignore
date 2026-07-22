@@ -5,4 +5,5 @@ portfolio-desktop.png
 portfolio-mobile.png
 .DS_Store
 *.pdf
+!Dhia_Lebenslauf.pdf
 *.docx
