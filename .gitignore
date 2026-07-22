@@ -4,3 +4,5 @@ dist/
 portfolio-desktop.png
 portfolio-mobile.png
 .DS_Store
+*.pdf
+*.docx
