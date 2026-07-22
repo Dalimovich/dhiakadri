@@ -14,7 +14,6 @@ for (const file of [
   'reveal-fix.css',
   'responsive.css',
   'script.js',
-  'Dhia_Lebenslauf.pdf',
   'robots.txt',
   'sitemap.xml',
   'site.webmanifest',
