@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.wrangler/
+portfolio-desktop.png
+portfolio-mobile.png
+.DS_Store
